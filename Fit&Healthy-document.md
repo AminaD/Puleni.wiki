@@ -1,9 +1,43 @@
 ## Zahtjevi i specifikacija aplikacije po modulima
 
 ####1. System module
+- Tipovi korisnika u sistemu su:
+
+         1. Gost korisnik 
+         2. Registrirani korisnik
+- Privilegije registriranih korisnika u sistemu su: 
+
+          1. Standardni korisnik 
+          2. Administrator
+
 ####2. Registration and login module
+
+- Gost korisnik može odabrati registrirati se ili prijaviti se na sistem.
+- Sistem omogućava registraciju gosta kao novog korisnika. Pri tome gost unosi sljedeće podatke: korisničko ime i željeni password.
+- Korisnička imena bi trebala biti jedinstvena, a password hashiran.
+- Registrirani korisnik se prijavljuje na sistem upotrebom svog korisničkog imena i passworda.
+- Banovani korisnik ne može se prijaviti na sistem.
+
+
 ####3. User module
+- Registrirani korisnik može koristiti funkcije ratinga, učestvovanja u forumima te odjave sa sistema.
+
+
+
 ####4. Admin module
+- Korisnik administrator ima pravo pristupa administratorskom dijelu sistema.
+- Administratorski dio sistema omogućava:
+
+        1. pregled i uređivanje korisničkih naloga - njihovo izlistavanje, pretraživanje, filtriranje,
+           izmjenu korisničkog opisnog teksta, korisničkog imena, banovanje i skidanje bana za korisnika.               Standardni korisnici mogu biti banovani tj. može im biti uskraćen pristup korištenju funkcija za registrirane korisnike.
+
+        2. dodavanje, izmjena i brisanje svih vrsta novosti na stranici 
+        3. dodavanje, izmjena i brisanje tema na forumu i njihovih komentara.
+
+- Administrator ne može banovati drugog administratora.
+- Administrator ne može smanjiti sam sebi privilegije
+
+
 ####5. Feed module
 ####6. Q&A module
 ####7. Search module
