@@ -8,3 +8,4 @@
 ####6. Q&A module
 ####7. Search module
 ####8. Rating module
+####9. Forum module
