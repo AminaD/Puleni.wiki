@@ -29,7 +29,7 @@
 - Administratorski dio sistema omogućava:
 
         1. pregled i uređivanje korisničkih naloga - njihovo izlistavanje, pretraživanje, filtriranje,
-           izmjenu korisničkog opisnog teksta, korisničkog imena, banovanje i skidanje bana za korisnika.               Standardni korisnici mogu biti banovani tj. može im biti uskraćen pristup korištenju funkcija za registrirane korisnike.
+           izmjenu korisničkog opisnog teksta, korisničkog imena, banovanje i skidanje bana za korisnika. Standardni korisnici mogu biti banovani, tj. može im biti uskraćen pristup korištenja funkcija za registrirane korisnike.
 
         2. dodavanje, izmjena i brisanje svih vrsta novosti na stranici 
         3. dodavanje, izmjena i brisanje tema na forumu i njihovih komentara.
