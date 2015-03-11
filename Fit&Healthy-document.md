@@ -39,6 +39,15 @@
 
 ####5. Feed module
 ####6. Q&A module
+- Gost korisnik može pristupiti, tj. čitati već postavljena pitanja, i odgovore na njih.
+- Registrirani korisnik može čitati već postavljena pitanja, i odgovore na njih, kao i postaviti pitanje. Pitanje 
+  se sastoji od naslova, sadržaja pitanja i liste ključnih riječi. Korisnik ne može objaviti pitanje koje ne  
+  sadrži makar jedno od navedenog.
+- Administrator može postaviti uređivati sadržaj tuđih pitanja i odgovora, obrisati pitanje, obrisati odgovor. - 
+- Za svako pitanje pohranjuju se podaci o: autoru, vremenu objave.
+- Registrirani korisnik može postaviti odgovor na bilo koje otvoreno pitanje.
+- Svaki registrirani korisnik može prijaviti pitanje ili odgovor adminstraciji.
+
 ####7. Search module
 ####8. Rating module
 ####9. Forum module
