@@ -49,5 +49,10 @@
 - Svaki registrirani korisnik može prijaviti pitanje ili odgovor adminstraciji.
 
 ####7. Search module
+- Svi korisnici, bilo da su ulogovani ili prijavljeni kao gost, mogu koristiti funkciju pretraživanja sadržaja, bilo da se radi o programima ishrane, vježbi ili postavljenim pitanjima.
+- Pretraga se može obavljati po ključnim riječima.
+
 ####8. Rating module
+- Registrirani korisnici mogu ocijeniti neki program ishrane.
+
 ####9. Forum module
