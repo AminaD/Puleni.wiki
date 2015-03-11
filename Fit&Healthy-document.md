@@ -1,7 +1,7 @@
 ## Zahtjevi i specifikacija aplikacije po modulima
 
 ####1. System module
-####2. Registration and login
+####2. Registration and login module
 ####3. User module
 ####4. Admin module
 ####5. Feed module
