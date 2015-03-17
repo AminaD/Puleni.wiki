@@ -38,6 +38,8 @@
 
 
 ####5. Feed module
+Svi korisnici imaju pristup feedu na početnoj stranici koji izlistava najnovije dodane programe vjezbanja, ishranu itd.
+
 ####6. Q&A module
 - Gost korisnik može pristupiti, tj. čitati već postavljena pitanja, i odgovore na njih.
 - Registrirani korisnik može čitati već postavljena pitanja, i odgovore na njih, kao i postaviti pitanje. Pitanje 
