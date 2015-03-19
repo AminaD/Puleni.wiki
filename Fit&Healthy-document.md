@@ -57,4 +57,4 @@
 ####8. Rating module
 - Registrirani korisnici mogu ocijeniti neki program ishrane.
 
-####9. Schedule module
+####9. Schedule module (Bice dodano)
