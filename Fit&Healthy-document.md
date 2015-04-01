@@ -58,3 +58,7 @@
 - Registrirani korisnici mogu ocijeniti neki program ishrane.
 
 ####9. Schedule module
+
+
+## Entity-Relationship dijagram
+![ERD dijagram] (http://http://i.imgur.com/j4A0nDG.png)
