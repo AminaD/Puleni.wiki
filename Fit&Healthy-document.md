@@ -61,4 +61,4 @@
 
 
 ## Entity-Relationship dijagram
-![ERD dijagram](https://www.imageupload.co.uk/image/ZZd7)
+![ERD dijagram](https://cloud.githubusercontent.com/assets/6910454/6935259/e634066a-d842-11e4-93d1-38f19d66a624.png)
