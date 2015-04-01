@@ -1,1 +1,1 @@
-Welcome to the Fith&Healthy wiki!
+Welcome to the Fit&Healthy wiki!
