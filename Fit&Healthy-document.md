@@ -68,10 +68,10 @@
 
 ## Specifikacija korištenja web servisa  
 
--Content Type :
+- Content Type :
 	application/json
 
--Body:
+- Body:
 	primjer json body za trainings
 
 	{
