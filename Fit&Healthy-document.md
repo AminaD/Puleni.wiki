@@ -67,3 +67,51 @@
 
 
 ## Specifikacija korištenja web servisa  
+
+-Content Type :
+	application/json
+
+-Body:
+	primjer json body za trainings
+
+	{
+	  "training": {
+	  "name": "testiramo update",
+	  "rating": "10",
+	  "description": "uspjesan update"
+	  }	
+
+	}
+
+
+API requests:
+
+=> Pregled svih treninga
+
+	url: https://fitandhealty-neidmbasic1.c9.io/trainings
+	method: GET
+	body: not needed
+
+=> Pregled treninga po id-u
+
+	url: https://fitandhealty-neidmbasic1.c9.io/trainings/id
+	method: GET
+	body: not needed
+
+=> Kreiranje treninga
+
+	url: https://fitandhealty-neidmbasic1.c9.io/trainings
+	method: POST
+	body: korištenje json body
+
+=> Izmjena treninga
+
+	url: https://fitandhealty-neidmbasic1.c9.io/trainings/id
+	method: UPDATE
+	body: korištenje json body
+
+=> Brisanje treninga
+
+	url: https://fitandhealty-neidmbasic1.c9.io/trainings/id
+	method: DELETE
+	body: not needed
