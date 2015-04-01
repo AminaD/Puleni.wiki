@@ -61,4 +61,4 @@
 
 
 ## Entity-Relationship dijagram
-![ERD dijagram] (http://http://i.imgur.com/j4A0nDG.png)
+![](i.imgur.com/j4A0nDG.png)
